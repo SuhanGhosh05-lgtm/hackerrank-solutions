@@ -41,7 +41,7 @@ Output will be of a single line, consisting of _age_, _first\_name_, _last\_name
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T12:35:41.028Z  
+**Submitted:** 2026-12-01T12:36:55.177Z  
 
 ```cpp
 #include <cmath>
