@@ -6,7 +6,7 @@
 // Platform    HackerRank
 // Language    cpp
 // Status      Accepted
-// Submitted   2026-12-01, 06:05 p.m.
+// Submitted   2026-12-01, 06:06 p.m.
 // ──────────────────────────────────────────────────
 
 #include <cmath>
