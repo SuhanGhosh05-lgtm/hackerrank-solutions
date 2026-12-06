@@ -29,7 +29,7 @@ For each test case, print $3$ lines containing the formatted $A$, $B$, and $C$, 
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T14:55:32.029Z  
+**Submitted:** 2026-12-06T14:53:48.141Z  
 
 ```cpp
 
