@@ -6,7 +6,7 @@
 // Platform    HackerRank
 // Language    cpp
 // Status      Accepted
-// Submitted   2026-12-06, 08:23 p.m.
+// Submitted   2026-12-06, 08:25 p.m.
 // ──────────────────────────────────────────────────
 
 
