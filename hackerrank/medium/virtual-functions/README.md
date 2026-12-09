@@ -48,7 +48,7 @@ If the object is of the *Student* class, print the space separated *name, age*, 
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T06:06:53.351Z  
+**Submitted:** 2026-12-09T06:12:35.394Z  
 
 ```cpp
 
