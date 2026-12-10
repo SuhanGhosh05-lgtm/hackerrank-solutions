@@ -28,7 +28,7 @@ Create a class called *Equilateral* which inherits from *Isosceles* and should h
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T06:21:24.345Z  
+**Submitted:** 2026-12-10T06:21:50.943Z  
 
 ```cpp
 #include <cmath>
